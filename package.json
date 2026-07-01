@@ -1,0 +1,16 @@
+{
+  "name": "jalrakshak",
+  "version": "0.1.0",
+  "private": true,
+  "description": "JalRakshak — Smart Community Health Monitoring & Early Warning System for water-borne diseases in rural Northeast India (SIH 25001, MoDoNER). Early-warning DECISION SUPPORT, not a guaranteed predictor.",
+  "//workspaces": "mobile is intentionally NOT a workspace — React Native / Metro do not tolerate dependency hoisting. It installs its own node_modules via `cd mobile && npm install`.",
+  "workspaces": [
+    "shared",
+    "backend",
+    "dashboard"
+  ],
+  "scripts": {
+    "build:shared": "npm run build --workspace shared"
+  },
+  "license": "MIT"
+}

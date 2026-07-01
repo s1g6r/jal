@@ -1,0 +1,76 @@
+{
+  "app": { "title": "JalRakshak" },
+  "disclaimer": "Early-warning decision support only. This does not replace medical advice or official public-health decisions.",
+  "tabs": {
+    "home": "Home",
+    "case": "Report Case",
+    "water": "Report Water",
+    "reports": "My Reports",
+    "alerts": "Alerts"
+  },
+  "home": {
+    "welcome": "Report patient symptoms and water observations. Works offline.",
+    "pending": "{{count}} report(s) waiting to sync",
+    "allSynced": "All reports synced",
+    "syncNow": "Sync now",
+    "syncing": "Syncing…",
+    "lastSync": "Last sync: {{when}}",
+    "never": "never",
+    "offlineNote": "You can keep reporting with no internet. Data is saved on this phone and synced later."
+  },
+  "case": {
+    "title": "Report a case",
+    "ageBand": "Age group",
+    "sex": "Sex",
+    "village": "Village",
+    "district": "District",
+    "symptoms": "Symptoms",
+    "diarrhea": "Diarrhoea",
+    "vomiting": "Vomiting",
+    "fever": "Fever",
+    "jaundice": "Jaundice (yellow eyes/skin)",
+    "dehydration": "Signs of dehydration",
+    "suspected": "Suspected illness (optional)",
+    "save": "Save case"
+  },
+  "water": {
+    "title": "Report a water source",
+    "village": "Village",
+    "district": "District",
+    "sourceType": "Source type",
+    "turbidity": "Turbidity / cloudiness (NTU, if known)",
+    "ph": "pH (if known)",
+    "ecoli": "E. coli present (if tested)",
+    "notes": "Observation notes",
+    "save": "Save water report"
+  },
+  "reports": {
+    "title": "My reports",
+    "cases": "Cases",
+    "water": "Water reports",
+    "empty": "No reports yet",
+    "synced": "synced",
+    "pending": "pending"
+  },
+  "alerts": {
+    "title": "Alerts",
+    "empty": "No alerts",
+    "acknowledge": "Acknowledge",
+    "acknowledged": "Acknowledged"
+  },
+  "settings": {
+    "title": "Settings",
+    "language": "Language",
+    "backendUrl": "Server URL",
+    "district": "My district",
+    "reporterId": "Reporter ID",
+    "save": "Save"
+  },
+  "common": {
+    "yes": "Yes",
+    "no": "No",
+    "unknown": "Unknown",
+    "saved": "Saved",
+    "required": "Please fill the required fields"
+  }
+}

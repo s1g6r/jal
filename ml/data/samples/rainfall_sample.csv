@@ -1,0 +1,521 @@
+district,date,rainfall_mm
+Kamrup Metropolitan,2024-05-20,5.2
+Cachar,2024-05-20,8.9
+Dhubri,2024-05-20,5.6
+East Khasi Hills,2024-05-20,7.0
+West Jaintia Hills,2024-05-20,4.2
+Kamrup Metropolitan,2024-05-21,5.5
+Cachar,2024-05-21,11.6
+Dhubri,2024-05-21,8.0
+East Khasi Hills,2024-05-21,13.2
+West Jaintia Hills,2024-05-21,9.3
+Kamrup Metropolitan,2024-05-22,7.7
+Cachar,2024-05-22,8.5
+Dhubri,2024-05-22,1.1
+East Khasi Hills,2024-05-22,13.0
+West Jaintia Hills,2024-05-22,10.8
+Kamrup Metropolitan,2024-05-23,8.3
+Cachar,2024-05-23,1.2
+Dhubri,2024-05-23,0.9
+East Khasi Hills,2024-05-23,5.3
+West Jaintia Hills,2024-05-23,6.9
+Kamrup Metropolitan,2024-05-24,8.0
+Cachar,2024-05-24,8.2
+Dhubri,2024-05-24,9.4
+East Khasi Hills,2024-05-24,6.7
+West Jaintia Hills,2024-05-24,10.9
+Kamrup Metropolitan,2024-05-25,8.6
+Cachar,2024-05-25,5.9
+Dhubri,2024-05-25,14.4
+East Khasi Hills,2024-05-25,13.2
+West Jaintia Hills,2024-05-25,15.7
+Kamrup Metropolitan,2024-05-26,5.2
+Cachar,2024-05-26,5.8
+Dhubri,2024-05-26,6.7
+East Khasi Hills,2024-05-26,10.2
+West Jaintia Hills,2024-05-26,13.5
+Kamrup Metropolitan,2024-05-27,8.8
+Cachar,2024-05-27,7.4
+Dhubri,2024-05-27,4.4
+East Khasi Hills,2024-05-27,8.3
+West Jaintia Hills,2024-05-27,17.2
+Kamrup Metropolitan,2024-05-28,4.8
+Cachar,2024-05-28,11.1
+Dhubri,2024-05-28,10.6
+East Khasi Hills,2024-05-28,3.0
+West Jaintia Hills,2024-05-28,11.4
+Kamrup Metropolitan,2024-05-29,13.9
+Cachar,2024-05-29,0.0
+Dhubri,2024-05-29,7.6
+East Khasi Hills,2024-05-29,11.6
+West Jaintia Hills,2024-05-29,6.9
+Kamrup Metropolitan,2024-05-30,10.9
+Cachar,2024-05-30,10.4
+Dhubri,2024-05-30,2.5
+East Khasi Hills,2024-05-30,18.0
+West Jaintia Hills,2024-05-30,16.1
+Kamrup Metropolitan,2024-05-31,13.3
+Cachar,2024-05-31,19.2
+Dhubri,2024-05-31,11.5
+East Khasi Hills,2024-05-31,14.1
+West Jaintia Hills,2024-05-31,4.4
+Kamrup Metropolitan,2024-06-01,12.3
+Cachar,2024-06-01,8.1
+Dhubri,2024-06-01,7.8
+East Khasi Hills,2024-06-01,5.1
+West Jaintia Hills,2024-06-01,6.8
+Kamrup Metropolitan,2024-06-02,7.2
+Cachar,2024-06-02,19.8
+Dhubri,2024-06-02,0.0
+East Khasi Hills,2024-06-02,3.9
+West Jaintia Hills,2024-06-02,15.2
+Kamrup Metropolitan,2024-06-03,17.4
+Cachar,2024-06-03,16.1
+Dhubri,2024-06-03,0.5
+East Khasi Hills,2024-06-03,0.0
+West Jaintia Hills,2024-06-03,16.7
+Kamrup Metropolitan,2024-06-04,6.6
+Cachar,2024-06-04,5.7
+Dhubri,2024-06-04,16.8
+East Khasi Hills,2024-06-04,24.1
+West Jaintia Hills,2024-06-04,15.8
+Kamrup Metropolitan,2024-06-05,12.2
+Cachar,2024-06-05,16.4
+Dhubri,2024-06-05,21.0
+East Khasi Hills,2024-06-05,21.1
+West Jaintia Hills,2024-06-05,19.2
+Kamrup Metropolitan,2024-06-06,14.3
+Cachar,2024-06-06,3.0
+Dhubri,2024-06-06,19.9
+East Khasi Hills,2024-06-06,24.7
+West Jaintia Hills,2024-06-06,20.0
+Kamrup Metropolitan,2024-06-07,0.2
+Cachar,2024-06-07,9.9
+Dhubri,2024-06-07,17.8
+East Khasi Hills,2024-06-07,1.6
+West Jaintia Hills,2024-06-07,14.9
+Kamrup Metropolitan,2024-06-08,18.1
+Cachar,2024-06-08,5.2
+Dhubri,2024-06-08,23.4
+East Khasi Hills,2024-06-08,22.9
+West Jaintia Hills,2024-06-08,15.7
+Kamrup Metropolitan,2024-06-09,14.4
+Cachar,2024-06-09,20.5
+Dhubri,2024-06-09,14.2
+East Khasi Hills,2024-06-09,29.3
+West Jaintia Hills,2024-06-09,11.8
+Kamrup Metropolitan,2024-06-10,10.1
+Cachar,2024-06-10,24.4
+Dhubri,2024-06-10,14.0
+East Khasi Hills,2024-06-10,10.8
+West Jaintia Hills,2024-06-10,26.8
+Kamrup Metropolitan,2024-06-11,22.9
+Cachar,2024-06-11,12.9
+Dhubri,2024-06-11,4.4
+East Khasi Hills,2024-06-11,18.6
+West Jaintia Hills,2024-06-11,17.4
+Kamrup Metropolitan,2024-06-12,11.6
+Cachar,2024-06-12,29.1
+Dhubri,2024-06-12,7.2
+East Khasi Hills,2024-06-12,33.5
+West Jaintia Hills,2024-06-12,7.1
+Kamrup Metropolitan,2024-06-13,8.5
+Cachar,2024-06-13,23.2
+Dhubri,2024-06-13,23.8
+East Khasi Hills,2024-06-13,30.3
+West Jaintia Hills,2024-06-13,23.5
+Kamrup Metropolitan,2024-06-14,15.5
+Cachar,2024-06-14,19.5
+Dhubri,2024-06-14,20.2
+East Khasi Hills,2024-06-14,20.0
+West Jaintia Hills,2024-06-14,23.5
+Kamrup Metropolitan,2024-06-15,19.1
+Cachar,2024-06-15,18.7
+Dhubri,2024-06-15,22.3
+East Khasi Hills,2024-06-15,28.9
+West Jaintia Hills,2024-06-15,42.7
+Kamrup Metropolitan,2024-06-16,17.7
+Cachar,2024-06-16,15.1
+Dhubri,2024-06-16,13.5
+East Khasi Hills,2024-06-16,23.1
+West Jaintia Hills,2024-06-16,32.0
+Kamrup Metropolitan,2024-06-17,13.0
+Cachar,2024-06-17,23.6
+Dhubri,2024-06-17,32.7
+East Khasi Hills,2024-06-17,0.0
+West Jaintia Hills,2024-06-17,9.9
+Kamrup Metropolitan,2024-06-18,18.1
+Cachar,2024-06-18,24.4
+Dhubri,2024-06-18,19.6
+East Khasi Hills,2024-06-18,19.3
+West Jaintia Hills,2024-06-18,30.7
+Kamrup Metropolitan,2024-06-19,18.9
+Cachar,2024-06-19,15.4
+Dhubri,2024-06-19,39.8
+East Khasi Hills,2024-06-19,29.7
+West Jaintia Hills,2024-06-19,17.2
+Kamrup Metropolitan,2024-06-20,16.1
+Cachar,2024-06-20,19.0
+Dhubri,2024-06-20,17.9
+East Khasi Hills,2024-06-20,0.0
+West Jaintia Hills,2024-06-20,18.5
+Kamrup Metropolitan,2024-06-21,26.1
+Cachar,2024-06-21,9.1
+Dhubri,2024-06-21,18.3
+East Khasi Hills,2024-06-21,39.2
+West Jaintia Hills,2024-06-21,35.7
+Kamrup Metropolitan,2024-06-22,31.0
+Cachar,2024-06-22,3.4
+Dhubri,2024-06-22,15.9
+East Khasi Hills,2024-06-22,22.6
+West Jaintia Hills,2024-06-22,33.6
+Kamrup Metropolitan,2024-06-23,28.1
+Cachar,2024-06-23,0.0
+Dhubri,2024-06-23,30.5
+East Khasi Hills,2024-06-23,7.7
+West Jaintia Hills,2024-06-23,35.2
+Kamrup Metropolitan,2024-06-24,4.7
+Cachar,2024-06-24,25.6
+Dhubri,2024-06-24,32.3
+East Khasi Hills,2024-06-24,26.4
+West Jaintia Hills,2024-06-24,29.4
+Kamrup Metropolitan,2024-06-25,26.5
+Cachar,2024-06-25,25.7
+Dhubri,2024-06-25,19.7
+East Khasi Hills,2024-06-25,51.4
+West Jaintia Hills,2024-06-25,41.8
+Kamrup Metropolitan,2024-06-26,16.5
+Cachar,2024-06-26,58.2
+Dhubri,2024-06-26,9.0
+East Khasi Hills,2024-06-26,43.3
+West Jaintia Hills,2024-06-26,24.3
+Kamrup Metropolitan,2024-06-27,21.0
+Cachar,2024-06-27,33.8
+Dhubri,2024-06-27,23.8
+East Khasi Hills,2024-06-27,40.0
+West Jaintia Hills,2024-06-27,6.7
+Kamrup Metropolitan,2024-06-28,4.9
+Cachar,2024-06-28,33.3
+Dhubri,2024-06-28,11.3
+East Khasi Hills,2024-06-28,15.0
+West Jaintia Hills,2024-06-28,7.7
+Kamrup Metropolitan,2024-06-29,33.3
+Cachar,2024-06-29,35.6
+Dhubri,2024-06-29,38.6
+East Khasi Hills,2024-06-29,16.7
+West Jaintia Hills,2024-06-29,29.6
+Kamrup Metropolitan,2024-06-30,8.9
+Cachar,2024-06-30,36.5
+Dhubri,2024-06-30,40.6
+East Khasi Hills,2024-06-30,17.8
+West Jaintia Hills,2024-06-30,53.6
+Kamrup Metropolitan,2024-07-01,31.5
+Cachar,2024-07-01,24.4
+Dhubri,2024-07-01,0.3
+East Khasi Hills,2024-07-01,55.4
+West Jaintia Hills,2024-07-01,29.1
+Kamrup Metropolitan,2024-07-02,14.9
+Cachar,2024-07-02,32.6
+Dhubri,2024-07-02,28.1
+East Khasi Hills,2024-07-02,57.8
+West Jaintia Hills,2024-07-02,15.2
+Kamrup Metropolitan,2024-07-03,34.0
+Cachar,2024-07-03,48.1
+Dhubri,2024-07-03,40.8
+East Khasi Hills,2024-07-03,30.5
+West Jaintia Hills,2024-07-03,19.8
+Kamrup Metropolitan,2024-07-04,33.2
+Cachar,2024-07-04,29.6
+Dhubri,2024-07-04,25.5
+East Khasi Hills,2024-07-04,58.1
+West Jaintia Hills,2024-07-04,27.7
+Kamrup Metropolitan,2024-07-05,0.0
+Cachar,2024-07-05,22.8
+Dhubri,2024-07-05,1.8
+East Khasi Hills,2024-07-05,48.5
+West Jaintia Hills,2024-07-05,37.5
+Kamrup Metropolitan,2024-07-06,15.6
+Cachar,2024-07-06,28.5
+Dhubri,2024-07-06,34.8
+East Khasi Hills,2024-07-06,36.2
+West Jaintia Hills,2024-07-06,54.4
+Kamrup Metropolitan,2024-07-07,22.0
+Cachar,2024-07-07,44.0
+Dhubri,2024-07-07,43.3
+East Khasi Hills,2024-07-07,63.5
+West Jaintia Hills,2024-07-07,22.0
+Kamrup Metropolitan,2024-07-08,33.0
+Cachar,2024-07-08,1.8
+Dhubri,2024-07-08,11.5
+East Khasi Hills,2024-07-08,0.7
+West Jaintia Hills,2024-07-08,51.3
+Kamrup Metropolitan,2024-07-09,8.9
+Cachar,2024-07-09,29.3
+Dhubri,2024-07-09,22.8
+East Khasi Hills,2024-07-09,35.3
+West Jaintia Hills,2024-07-09,23.7
+Kamrup Metropolitan,2024-07-10,26.0
+Cachar,2024-07-10,56.3
+Dhubri,2024-07-10,26.0
+East Khasi Hills,2024-07-10,45.7
+West Jaintia Hills,2024-07-10,51.0
+Kamrup Metropolitan,2024-07-11,21.2
+Cachar,2024-07-11,11.1
+Dhubri,2024-07-11,18.5
+East Khasi Hills,2024-07-11,55.9
+West Jaintia Hills,2024-07-11,6.1
+Kamrup Metropolitan,2024-07-12,16.6
+Cachar,2024-07-12,45.3
+Dhubri,2024-07-12,36.0
+East Khasi Hills,2024-07-12,36.7
+West Jaintia Hills,2024-07-12,48.3
+Kamrup Metropolitan,2024-07-13,25.7
+Cachar,2024-07-13,12.4
+Dhubri,2024-07-13,5.6
+East Khasi Hills,2024-07-13,25.0
+West Jaintia Hills,2024-07-13,50.6
+Kamrup Metropolitan,2024-07-14,17.1
+Cachar,2024-07-14,16.7
+Dhubri,2024-07-14,16.0
+East Khasi Hills,2024-07-14,8.6
+West Jaintia Hills,2024-07-14,32.7
+Kamrup Metropolitan,2024-07-15,9.8
+Cachar,2024-07-15,36.0
+Dhubri,2024-07-15,0.0
+East Khasi Hills,2024-07-15,43.1
+West Jaintia Hills,2024-07-15,23.7
+Kamrup Metropolitan,2024-07-16,0.7
+Cachar,2024-07-16,41.6
+Dhubri,2024-07-16,22.5
+East Khasi Hills,2024-07-16,0.0
+West Jaintia Hills,2024-07-16,19.6
+Kamrup Metropolitan,2024-07-17,27.5
+Cachar,2024-07-17,23.6
+Dhubri,2024-07-17,36.4
+East Khasi Hills,2024-07-17,51.1
+West Jaintia Hills,2024-07-17,46.6
+Kamrup Metropolitan,2024-07-18,27.9
+Cachar,2024-07-18,51.0
+Dhubri,2024-07-18,34.8
+East Khasi Hills,2024-07-18,45.6
+West Jaintia Hills,2024-07-18,0.0
+Kamrup Metropolitan,2024-07-19,34.7
+Cachar,2024-07-19,50.6
+Dhubri,2024-07-19,22.3
+East Khasi Hills,2024-07-19,28.5
+West Jaintia Hills,2024-07-19,68.9
+Kamrup Metropolitan,2024-07-20,2.9
+Cachar,2024-07-20,37.7
+Dhubri,2024-07-20,57.8
+East Khasi Hills,2024-07-20,19.9
+West Jaintia Hills,2024-07-20,47.0
+Kamrup Metropolitan,2024-07-21,46.4
+Cachar,2024-07-21,28.6
+Dhubri,2024-07-21,33.4
+East Khasi Hills,2024-07-21,53.8
+West Jaintia Hills,2024-07-21,19.1
+Kamrup Metropolitan,2024-07-22,22.8
+Cachar,2024-07-22,34.8
+Dhubri,2024-07-22,36.7
+East Khasi Hills,2024-07-22,36.3
+West Jaintia Hills,2024-07-22,31.3
+Kamrup Metropolitan,2024-07-23,11.7
+Cachar,2024-07-23,24.8
+Dhubri,2024-07-23,37.5
+East Khasi Hills,2024-07-23,38.6
+West Jaintia Hills,2024-07-23,19.8
+Kamrup Metropolitan,2024-07-24,13.7
+Cachar,2024-07-24,70.2
+Dhubri,2024-07-24,40.5
+East Khasi Hills,2024-07-24,48.2
+West Jaintia Hills,2024-07-24,0.0
+Kamrup Metropolitan,2024-07-25,30.8
+Cachar,2024-07-25,37.1
+Dhubri,2024-07-25,47.2
+East Khasi Hills,2024-07-25,44.1
+West Jaintia Hills,2024-07-25,33.1
+Kamrup Metropolitan,2024-07-26,29.4
+Cachar,2024-07-26,0.8
+Dhubri,2024-07-26,38.6
+East Khasi Hills,2024-07-26,42.0
+West Jaintia Hills,2024-07-26,22.0
+Kamrup Metropolitan,2024-07-27,38.5
+Cachar,2024-07-27,56.1
+Dhubri,2024-07-27,7.5
+East Khasi Hills,2024-07-27,23.9
+West Jaintia Hills,2024-07-27,38.6
+Kamrup Metropolitan,2024-07-28,25.0
+Cachar,2024-07-28,23.4
+Dhubri,2024-07-28,12.8
+East Khasi Hills,2024-07-28,73.1
+West Jaintia Hills,2024-07-28,50.7
+Kamrup Metropolitan,2024-07-29,9.2
+Cachar,2024-07-29,9.5
+Dhubri,2024-07-29,45.9
+East Khasi Hills,2024-07-29,52.5
+West Jaintia Hills,2024-07-29,63.2
+Kamrup Metropolitan,2024-07-30,31.6
+Cachar,2024-07-30,16.2
+Dhubri,2024-07-30,27.7
+East Khasi Hills,2024-07-30,0.0
+West Jaintia Hills,2024-07-30,20.5
+Kamrup Metropolitan,2024-07-31,21.6
+Cachar,2024-07-31,35.7
+Dhubri,2024-07-31,15.4
+East Khasi Hills,2024-07-31,32.2
+West Jaintia Hills,2024-07-31,39.8
+Kamrup Metropolitan,2024-08-01,26.1
+Cachar,2024-08-01,36.9
+Dhubri,2024-08-01,26.5
+East Khasi Hills,2024-08-01,28.5
+West Jaintia Hills,2024-08-01,44.6
+Kamrup Metropolitan,2024-08-02,22.2
+Cachar,2024-08-02,16.2
+Dhubri,2024-08-02,16.3
+East Khasi Hills,2024-08-02,33.5
+West Jaintia Hills,2024-08-02,29.8
+Kamrup Metropolitan,2024-08-03,23.1
+Cachar,2024-08-03,27.2
+Dhubri,2024-08-03,25.4
+East Khasi Hills,2024-08-03,30.8
+West Jaintia Hills,2024-08-03,11.5
+Kamrup Metropolitan,2024-08-04,25.5
+Cachar,2024-08-04,40.9
+Dhubri,2024-08-04,28.0
+East Khasi Hills,2024-08-04,29.4
+West Jaintia Hills,2024-08-04,37.4
+Kamrup Metropolitan,2024-08-05,10.7
+Cachar,2024-08-05,1.4
+Dhubri,2024-08-05,23.3
+East Khasi Hills,2024-08-05,17.1
+West Jaintia Hills,2024-08-05,41.3
+Kamrup Metropolitan,2024-08-06,9.3
+Cachar,2024-08-06,0.0
+Dhubri,2024-08-06,10.7
+East Khasi Hills,2024-08-06,56.3
+West Jaintia Hills,2024-08-06,24.0
+Kamrup Metropolitan,2024-08-07,6.3
+Cachar,2024-08-07,15.8
+Dhubri,2024-08-07,27.6
+East Khasi Hills,2024-08-07,38.6
+West Jaintia Hills,2024-08-07,31.7
+Kamrup Metropolitan,2024-08-08,34.3
+Cachar,2024-08-08,33.8
+Dhubri,2024-08-08,21.2
+East Khasi Hills,2024-08-08,39.4
+West Jaintia Hills,2024-08-08,52.2
+Kamrup Metropolitan,2024-08-09,28.7
+Cachar,2024-08-09,37.1
+Dhubri,2024-08-09,9.7
+East Khasi Hills,2024-08-09,27.5
+West Jaintia Hills,2024-08-09,38.2
+Kamrup Metropolitan,2024-08-10,16.1
+Cachar,2024-08-10,36.9
+Dhubri,2024-08-10,26.8
+East Khasi Hills,2024-08-10,42.3
+West Jaintia Hills,2024-08-10,24.5
+Kamrup Metropolitan,2024-08-11,42.2
+Cachar,2024-08-11,38.1
+Dhubri,2024-08-11,18.0
+East Khasi Hills,2024-08-11,29.8
+West Jaintia Hills,2024-08-11,61.6
+Kamrup Metropolitan,2024-08-12,15.0
+Cachar,2024-08-12,33.1
+Dhubri,2024-08-12,29.5
+East Khasi Hills,2024-08-12,27.9
+West Jaintia Hills,2024-08-12,10.9
+Kamrup Metropolitan,2024-08-13,19.4
+Cachar,2024-08-13,26.5
+Dhubri,2024-08-13,30.3
+East Khasi Hills,2024-08-13,37.9
+West Jaintia Hills,2024-08-13,25.9
+Kamrup Metropolitan,2024-08-14,24.8
+Cachar,2024-08-14,27.9
+Dhubri,2024-08-14,20.8
+East Khasi Hills,2024-08-14,27.3
+West Jaintia Hills,2024-08-14,22.0
+Kamrup Metropolitan,2024-08-15,22.7
+Cachar,2024-08-15,10.1
+Dhubri,2024-08-15,12.6
+East Khasi Hills,2024-08-15,26.0
+West Jaintia Hills,2024-08-15,6.5
+Kamrup Metropolitan,2024-08-16,12.9
+Cachar,2024-08-16,0.0
+Dhubri,2024-08-16,11.8
+East Khasi Hills,2024-08-16,32.4
+West Jaintia Hills,2024-08-16,30.5
+Kamrup Metropolitan,2024-08-17,15.7
+Cachar,2024-08-17,18.0
+Dhubri,2024-08-17,5.1
+East Khasi Hills,2024-08-17,47.0
+West Jaintia Hills,2024-08-17,29.1
+Kamrup Metropolitan,2024-08-18,24.3
+Cachar,2024-08-18,11.1
+Dhubri,2024-08-18,15.5
+East Khasi Hills,2024-08-18,2.2
+West Jaintia Hills,2024-08-18,31.3
+Kamrup Metropolitan,2024-08-19,22.4
+Cachar,2024-08-19,1.0
+Dhubri,2024-08-19,16.2
+East Khasi Hills,2024-08-19,30.6
+West Jaintia Hills,2024-08-19,2.6
+Kamrup Metropolitan,2024-08-20,1.3
+Cachar,2024-08-20,8.7
+Dhubri,2024-08-20,11.1
+East Khasi Hills,2024-08-20,6.7
+West Jaintia Hills,2024-08-20,21.6
+Kamrup Metropolitan,2024-08-21,16.2
+Cachar,2024-08-21,23.9
+Dhubri,2024-08-21,21.2
+East Khasi Hills,2024-08-21,38.3
+West Jaintia Hills,2024-08-21,32.7
+Kamrup Metropolitan,2024-08-22,4.8
+Cachar,2024-08-22,13.2
+Dhubri,2024-08-22,7.2
+East Khasi Hills,2024-08-22,9.8
+West Jaintia Hills,2024-08-22,19.2
+Kamrup Metropolitan,2024-08-23,13.6
+Cachar,2024-08-23,21.3
+Dhubri,2024-08-23,3.0
+East Khasi Hills,2024-08-23,7.8
+West Jaintia Hills,2024-08-23,19.2
+Kamrup Metropolitan,2024-08-24,11.9
+Cachar,2024-08-24,14.0
+Dhubri,2024-08-24,13.9
+East Khasi Hills,2024-08-24,12.3
+West Jaintia Hills,2024-08-24,25.4
+Kamrup Metropolitan,2024-08-25,15.0
+Cachar,2024-08-25,15.3
+Dhubri,2024-08-25,9.2
+East Khasi Hills,2024-08-25,17.6
+West Jaintia Hills,2024-08-25,0.0
+Kamrup Metropolitan,2024-08-26,6.3
+Cachar,2024-08-26,15.8
+Dhubri,2024-08-26,3.3
+East Khasi Hills,2024-08-26,20.5
+West Jaintia Hills,2024-08-26,18.9
+Kamrup Metropolitan,2024-08-27,3.7
+Cachar,2024-08-27,13.1
+Dhubri,2024-08-27,10.9
+East Khasi Hills,2024-08-27,22.1
+West Jaintia Hills,2024-08-27,22.2
+Kamrup Metropolitan,2024-08-28,11.4
+Cachar,2024-08-28,8.3
+Dhubri,2024-08-28,11.6
+East Khasi Hills,2024-08-28,16.8
+West Jaintia Hills,2024-08-28,22.4
+Kamrup Metropolitan,2024-08-29,12.9
+Cachar,2024-08-29,8.9
+Dhubri,2024-08-29,3.9
+East Khasi Hills,2024-08-29,13.6
+West Jaintia Hills,2024-08-29,10.0
+Kamrup Metropolitan,2024-08-30,4.8
+Cachar,2024-08-30,12.7
+Dhubri,2024-08-30,8.8
+East Khasi Hills,2024-08-30,17.0
+West Jaintia Hills,2024-08-30,19.2
+Kamrup Metropolitan,2024-08-31,8.3
+Cachar,2024-08-31,28.1
+Dhubri,2024-08-31,9.5
+East Khasi Hills,2024-08-31,24.1
+West Jaintia Hills,2024-08-31,15.6

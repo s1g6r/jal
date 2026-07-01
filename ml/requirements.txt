@@ -1,0 +1,22 @@
+# JalRakshak ML pipeline — all free / open source.
+# Pinned to conservative minimums; Colab already ships compatible versions.
+
+pandas>=2.0
+numpy>=1.24
+scikit-learn>=1.3
+joblib>=1.3
+
+# Prediction service (step 4)
+fastapi>=0.110
+uvicorn>=0.27
+pydantic>=2.0
+
+# Feature-importance chart + metrics plots (step 3)
+matplotlib>=3.7
+
+# Optional: gradient boosting alternative to sklearn's GradientBoosting.
+# Commented out so `pip install -r` stays lean; uncomment to enable in train.py.
+# xgboost>=2.0
+
+# NOTE: rainfall is fetched from the free, no-key Open-Meteo historical API using
+# Python's stdlib urllib — no extra HTTP dependency is required.

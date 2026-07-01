@@ -1,0 +1,19 @@
+{
+  "app": { "title": "JalRakshak" },
+  "disclaimer": "Kane ka dei tang ban ai jingirap ha ka jingthaw pyrshah - kam long ka jingiakhun bad ka jingwan ïalade jong ki nongialam pyrshah.",
+  "tabs": {
+    "home": "Iing",
+    "case": "Ai Case",
+    "water": "Ai Um",
+    "reports": "Ki Report jong nga",
+    "alerts": "Ki Jingsngew"
+  },
+  "home": {
+    "syncNow": "Sync mynta",
+    "offlineNote": "Phi lah ban report lymne don internet. Ka data ka sah hapoh kane ka phone."
+  },
+  "case": { "save": "Buh" },
+  "water": { "save": "Buh" },
+  "alerts": { "empty": "Ym don jingsngew" },
+  "common": { "yes": "Haoid", "no": "Em", "saved": "La buh" }
+}

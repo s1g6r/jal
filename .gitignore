@@ -1,0 +1,33 @@
+# Dependencies
+node_modules/
+**/node_modules/
+
+# Builds
+dist/
+build/
+.expo/
+web-build/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+ml/**/*.joblib
+ml/**/metrics.json
+ml/**/*.png
+
+# Data artifacts (keep sample inputs, ignore generated datasets)
+ml/data/generated/
+*.sqlite
+*.db
+
+# Env / secrets — NEVER commit keys. No secrets in the app bundle.
+.env
+.env.*
+!.env.example
+
+# Editor / OS
+.DS_Store
+.vscode/
+.idea/

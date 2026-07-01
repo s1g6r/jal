@@ -1,0 +1,39 @@
+state,district,disease,week,cases,deaths,outbreak_declared
+Assam,Kamrup Metro,Acute Diarrheal Disease,2024-W24,3,0,0
+Assam,Kamrup Metro,Acute Diarrheal Disease,2024-W25,4,0,0
+Assam,Kamrup Metro,Acute Diarrheal Disease,2024-W26,6,0,0
+Assam,Kamrup Metro,Acute Diarrheal Disease,2024-W27,9,0,0
+Assam,Kamrup Metro,Acute Diarrheal Disease,2024-W28,14,1,0
+Assam,Kamrup Metro,Acute Diarrheal Disease,2024-W29,20,1,1
+Assam,Kamrup Metro,Acute Diarrheal Disease,2024-W30,28,2,1
+Assam,Kamrup Metro,Acute Diarrheal Disease,2024-W31,22,1,1
+Assam,Kamrup Metro,Acute Diarrheal Disease,2024-W32,12,0,0
+Assam,Kamrup Metro,Acute Diarrheal Disease,2024-W33,7,0,0
+Assam,Kamrup Metro,Acute Diarrheal Disease,2024-W34,4,0,0
+Assam,Cachar,Cholera,2024-W26,2,0,0
+Assam,Cachar,Cholera,2024-W27,3,0,0
+Assam,Cachar,Cholera,2024-W28,7,1,0
+Assam,Cachar,Cholera,2024-W29,12,1,1
+Assam,Cachar,Cholera,2024-W30,15,2,1
+Assam,Cachar,Cholera,2024-W31,9,1,0
+Assam,Cachar,Cholera,2024-W32,4,0,0
+Meghalaya,East Khasi Hills,Typhoid,2024-W22,2,0,0
+Meghalaya,East Khasi Hills,Typhoid,2024-W23,3,0,0
+Meghalaya,East Khasi Hills,Typhoid,2024-W24,5,0,0
+Meghalaya,East Khasi Hills,Typhoid,2024-W25,8,0,0
+Meghalaya,East Khasi Hills,Typhoid,2024-W26,11,0,1
+Meghalaya,East Khasi Hills,Typhoid,2024-W27,14,1,1
+Meghalaya,East Khasi Hills,Typhoid,2024-W28,10,0,0
+Meghalaya,East Khasi Hills,Typhoid,2024-W29,6,0,0
+Meghalaya,East Khasi Hills,Typhoid,2024-W30,3,0,0
+Assam,Dhubri,Hepatitis A,2024-W28,2,0,0
+Assam,Dhubri,Hepatitis A,2024-W29,3,0,0
+Assam,Dhubri,Hepatitis A,2024-W30,5,0,0
+Assam,Dhubri,Hepatitis A,2024-W31,4,0,0
+Meghalaya,Jaintia Hills,Acute Diarrheal Disease,2024-W30,2,0,0
+Meghalaya,Jaintia Hills,Acute Diarrheal Disease,2024-W31,3,0,0
+Meghalaya,Jaintia Hills,Acute Diarrheal Disease,2024-W32,2,0,0
+Assam,Tinsukia,Acute Diarrheal Disease,2024-W29,4,0,0
+Assam,Tinsukia,Acute Diarrheal Disease,2024-W30,6,0,0
+Assam,Kamrup Metro,Malaria,2024-W29,5,0,0
+Meghalaya,East Khasi Hills,Dengue,2024-W27,3,0,0
